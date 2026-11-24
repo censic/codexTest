@@ -1,22 +1,22 @@
 # BOS–MCI Holiday Flight Monitor
 
-**Last checked:** 2026-11-17T19:54:39+00:00  
+**Last checked:** 2026-11-24T21:21:00+00:00  
 **Source:** SerpApi Google Flights with `deep_search=true`; booking-option verification is explicitly labeled.  
 **Coverage:** 2 of 2 configured travel windows returned.  
-**Searches remaining when run began:** 230 of 250
+**Searches remaining when run began:** 250 of 250
 
 > Prices can change after the timestamp above. A ‘booking verified’ price came from Google Flights booking options during this run. Other prices are exact fares displayed by Google Flights at their listed search timestamp, but were not independently re-priced at checkout.
 
 ## Thanksgiving 2026
 
-- **Cheapest usable:** 2026-11-25 → 2026-11-28, $899, Nonstop outbound / Nonstop return, any time Wednesday (booking option verified).
-- **Best nonstop:** 2026-11-25 → 2026-11-28, $899, Nonstop outbound / Nonstop return, any time Wednesday (booking option verified).
+- **Cheapest usable:** 2026-11-25 → 2026-11-29, $823, 1 stop outbound / 1 stop return, any time Wednesday (booking option verified).
+- **Best nonstop:** No fully nonstop itinerary was selected within the $100 nonstop preference threshold.
 - **Best after-work outbound:** No verified itinerary found.
 
 | Outbound | Window | Return | Outbound flight | Return flight | Stops | Price | Verification | Change |
 |---|---|---|---|---|---|---:|---|---:|
-| 2026-11-25 15:00 | any time Wednesday | 2026-11-28 12:45 | WN 1479 | WN 672 | Nonstop / Nonstop | $899 | Verified: Southwest | New |
-| 2026-11-25 15:00 | any time Wednesday | 2026-11-29 05:30 | WN 1479 | WN 2717, WN 1086 | Nonstop / 1 stop | $909 | Displayed fare | +$71 |
+| 2026-11-25 05:39 | any time Wednesday | 2026-11-28 05:30 | AA 421, AA 4745 | WN 2690, WN 3002, WN 4918 | 1 stop / 2 stops | $874 | Displayed fare | New |
+| 2026-11-25 05:39 | any time Wednesday | 2026-11-29 19:29 | AA 421, AA 4745 | AA 6292, AA 981 | 1 stop / 1 stop | $823 | Verified: American | New |
 
 ## Christmas / New Year 2026–2027
 
