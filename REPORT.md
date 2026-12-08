@@ -1,6 +1,6 @@
 # BOS–MCI Holiday Flight Monitor
 
-**Last checked:** 2026-12-02T09:06:26+00:00  
+**Last checked:** 2026-12-08T22:27:27+00:00  
 **Source:** SerpApi Google Flights with `deep_search=true`; booking-option verification is explicitly labeled.  
 **Coverage:** 0 of 2 configured travel windows returned.  
 **Searches remaining when run began:** 245 of 250
